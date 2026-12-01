@@ -22,21 +22,13 @@
     glossary
 
     contributing
-    partners
+    Historical Acknowledgments <partners>
 
     references
 
 
-Welcome to SkyWater SKY130 PDK's documentation!
-===============================================
-
-.. warning::
-    This documentation is currently a **work in progress**.
-
-.. image:: _static/skywater-pdk-logo.png
-    :align: center
-    :alt: SkyWater PDK Logo Image.
-
+SkyWater SKY130 Open Source PDK Documentation
+=============================================
 
 .. _CurrentStatus:
 
@@ -49,11 +41,9 @@ Current Status - |current-status|
 Resources
 =========
 
-The latest SkyWater SKY130 PDK design resources can be downloaded from the following repositories:
-
-* `On Github @ google/skywater-pdk <https://github.com/google/skywater-pdk>`_
-* `Google CodeSearch interface @ https://cs.opensource.google/skywater-pdk <https://cs.opensource.google/skywater-pdk>`_
-* `foss-eda-tools.googlesource.com/skywater-pdk <https://foss-eda-tools.googlesource.com/skywater-pdk/>`_
+* `CHIPS Alliance <https://www.chipsalliance.org/>`_
+* `Upstream GitHub repository <https://github.com/google/skywater-pdk>`_ *(transitioning to CHIPS Alliance)*.
+* `Community-maintained FOSSi Foundation fork <https://github.com/fossi-foundation/skywater-pdk>`_ and `open-pdks <https://github.com/fossi-foundation/open-pdks>`_.
 
 Indices and tables
 ==================

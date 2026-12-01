@@ -32,9 +32,9 @@ setup(
     description='Python library for working with files found in the SkyWater PDK',
     long_description=long_description,
     long_description_content_type='text/x-rst',
+    # TODO(chipsalliance): Update URLs after CHIPS Alliance transfer.
     url='https://github.com/google/skywater-pdk',
     author='SkyWater PDK Authors',
-    author_email='skywater-pdk-dev@googlegroups.com',
     classifiers=[
         'Development Status :: 3 - Alpha',
         'Intended Audience :: Developers',
@@ -60,13 +60,8 @@ setup(
         'test': ['coverage'],
     },
 
-    entry_points={
-        'console_scripts': [
-            'sample=sample:main',
-        ],
-    },
-
     project_urls={
+        # TODO(chipsalliance): Update URLs after CHIPS Alliance transfer.
         'Bug Reports': 'https://github.com/google/skywater-pdk/issues',
         'Source': 'https://github.com/google/skywater-pdk/',
     },

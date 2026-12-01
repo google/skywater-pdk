@@ -1,36 +1,26 @@
 How to Contribute
 =================
 
-We'd love to accept your patches and contributions to this project.
-There are just a few small guidelines you need to follow.
+.. note::
+   This repository is in the process of transitioning to the Linux Foundation `CHIPS Alliance <https://www.chipsalliance.org/>`_ to establish a PDK workgroup. Pull requests and issues are not actively triaged while the transfer and workgroup formation are underway.
 
-Contributor License Agreement
------------------------------
+Governance & Licensing
+----------------------
 
-Contributions to this project must be accompanied by a Contributor
-License Agreement. You (or your employer) retain the copyright to your
-contribution; this simply gives us permission to use and redistribute
-your contributions as part of the project. Head over to
-https://cla.developers.google.com/ to see your current agreements on
-file or to sign a new one.
+As part of the transition to **CHIPS Alliance** (a Linux Foundation project):
 
-You generally only need to submit a CLA once, so if you've already
-submitted one (even if it was for a different project), you probably
-don't need to do it again.
+* Contributions are transitioning away from the Google Contributor License Agreement to CHIPS Alliance governance and the `CHIPS Alliance Intellectual Property Policy <https://technical-charter.chipsalliance.org>`_.
+* All contributions are licensed under the Apache License 2.0. New source files should include the standard SPDX Apache-2.0 header (``Copyright <Year> SkyWater PDK Authors``, ``SPDX-License-Identifier: Apache-2.0``).
+* Please sign off commits with ``git commit -s`` (Developer Certificate of Origin) to certify that you have the right to submit your contribution under the project's license.
+* Do **not** submit any proprietary or NDA-restricted Cypress, SkyWater, or third-party foundry data. See :doc:`previous` for guidance on identifying NDA nomenclature.
 
-Code reviews
+Code Reviews
 ------------
 
-All submissions, including submissions by project members, require
-review. We use GitHub pull requests for this purpose. Consult `GitHub
-Help <https://help.github.com/articles/about-pull-requests/>`__ for more
-information on using pull requests.
+All submissions, including submissions by project members, require review via GitHub pull requests. Consult `GitHub Docs <https://docs.github.com/en/pull-requests>`_ for more information on submitting pull requests.
 
-Community Guidelines
---------------------
-
-This project follows `Google's Open Source Community
-Guidelines <https://opensource.google/conduct/>`__.
+Code of Conduct
+---------------
 
 .. include:: code-of-conduct.rst
     :start-after: community_guidelines_text

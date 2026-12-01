@@ -13,8 +13,7 @@ License
 =======
 
 Like the SkyWater Open Source PDK, the SkyWater Python Module is released under
-the
-`Apache 2.0 license <https://github.com/google/skywater-pdk/blob/master/scripts/python-skywater-pdk/LICENSE>`_.
+the `Apache 2.0 license <LICENSE>`_.
 
 The copyright details (which should also be found at the top of every file) are;
 
