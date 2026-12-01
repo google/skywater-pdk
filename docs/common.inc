@@ -1,1 +1,1 @@
-.. |current-status| replace:: **Experimental Preview**
+.. |current-status| replace:: **Transitioning to CHIPS Alliance**

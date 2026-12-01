@@ -89,6 +89,7 @@ master_doc = 'index'
 # Enable github links when not on readthedocs
 on_rtd = os.environ.get('READTHEDOCS', None) == 'True'
 if not on_rtd:
+    # TODO(chipsalliance): Update GitHub org/repo after CHIPS Alliance transfer.
     html_context = {
         "display_github": True,         # Integrate GitHub
         "github_user": "google",        # Username
@@ -156,8 +157,6 @@ pygments_style = None
 #
 html_theme = "sphinx_symbiflow_theme"
 
-html_logo = "_static/skywater-pdk-logo-top.png"
-
 # Theme options are theme-specific and customize the look and feel of a theme
 # further.  For a list of options available for each theme, see the
 # documentation.
@@ -168,7 +167,7 @@ html_theme_options = {
     'color_primary': 'light-green',
     'color_accent': 'teal',
 
-    # Set the repo location to get a badge with stats
+    # TODO(chipsalliance): Update GitHub org/repo after CHIPS Alliance transfer.
     'github_url': 'https://github.com/google/skywater-pdk',
     'repo_name': 'google/skywater-pdk',
 

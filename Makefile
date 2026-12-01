@@ -33,15 +33,16 @@ $(TOP_DIR)/third_party/make-env/conda.mk: $(TOP_DIR)/.gitmodules
 .DEFAULT_GOAL := all
 
 include $(TOP_DIR)/scripts/make/git.mk
-README.rst: README.src.rst docs/status.rst Makefile | $(CONDA_ENV_PYTHON)
-	@rm -f README.rst
-	$(IN_CONDA_ENV) rst_include include README.src.rst - \
-		| sed \
-			-e's@|TAG_VERSION|@$(TAG_VERSION)@g' \
-			-e's@:ref:`Versioning Information`@`Versioning Information <docs/versioning.rst>`_@g' \
-			-e's@:ref:`Known Issues`@`Known Issues <docs/known_issues.rst>`_@g' \
-			-e's@.. warning::@*Warning*@g' \
-		> README.rst
+
+help:
+	@echo "Available targets:"
+	@echo "  submodules      - Initialize/update library submodules (~7GB)"
+	@echo "  timing          - Regenerate Liberty timing files for standard cell libraries"
+	@echo "  check           - Run license header checks and Python linting"
+	@echo "  check-licenses  - Verify Apache 2.0 license headers"
+	@echo "  lint-python     - Run flake8 syntax checks on Python scripts"
+
+.PHONY: help
 
 
 COPYRIGHT_HOLDER := SkyWater PDK Authors
@@ -75,7 +76,7 @@ lint-python: | $(CONDA_ENV_PYTHON)
 check: check-licenses lint-python
 	@true
 
-all: README.rst
+all: help
 	@true
 
 

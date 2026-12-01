@@ -1,111 +1,30 @@
-Partners
---------
+Historical Acknowledgments
+==========================
 
-Open Source SkyWater PDK
-========================
+The SkyWater SKY130 Open Source PDK was originally launched in 2020 through a collaboration between **SkyWater Technology Foundry** and **Google**, with early technical contributions, tooling, and research support from a broad set of industry and academic collaborators.
 
-.. rst-class:: align-center
+Founding Release Collaboration (2020)
+-------------------------------------
 
-|google|_ |nbsp| |skywater|_
+* `SkyWater Technology <https://www.skywatertechnology.com/>`_
+* Google
 
-.. |skywater| image:: _static/logo/skywater-logo.png
-    :width: 49%
-    :alt: Skywater logo
+Early Industry Contributors
+---------------------------
 
-.. _skywater: https://www.skywatertechnology.com/
+* `Antmicro <https://antmicro.com/>`_
+* `Blue Cheetah Analog Design <https://www.bcanalog.com/>`_
+* Efabless Corporation *(historical contributor to early SKY130 tooling and Open MPW shuttle infrastructure)*
 
-Open Source MPW Shuttle Program
-===============================
+Early Academic Contributors
+---------------------------
 
-.. rst-class:: align-center
+* `American University in Cairo <https://www.aucegypt.edu/>`_
+* `Ohio State University <https://www.osu.edu/>`_ / Ohio Supercomputer Center
+* `Oklahoma State University <https://go.okstate.edu/>`_
+* `University of California, Santa Cruz <https://www.ucsc.edu/>`_
+* `University of California, San Diego <https://ucsd.edu/>`_
+* `University of Michigan <https://umich.edu/>`_
 
-|google|_ |nbsp| |efabless_big|_
-
-.. |efabless_big| image:: _static/logo/efabless_logo.png
-    :width: 49%
-    :alt: Efabless logo
-
-.. _efabless_big: https://www.efabless.com
-
-.. |google| image:: _static/logo/google-logo.png
-    :width: 49%
-    :alt: Google logo
-
-.. _google: https://www.google.com/
-
-Industry partners
-=================
-
-.. rst-class:: align-center
-
-|antmicro|_ |nbsp| |cheetah|_ |nbsp| |efabless|_
-
-.. |antmicro| image:: _static/logo/antmicro_logo.png
-    :width: 33%
-    :alt: Antmicro logo
-
-.. _antmicro: https://antmicro.com/
-
-.. |cheetah| image:: _static/logo/blue_cheetah_logo.svg
-    :width: 32%
-    :alt: Blue Chetah logo
-
-.. _cheetah: https://www.bcanalog.com/
-
-.. |efabless| image:: _static/logo/efabless_logo.png
-    :width: 32%
-    :alt: efabless logo
-
-.. _efabless: https://www.efabless.com/
-
-
-Academic partners
-=================
-
-.. rst-class:: align-center
-   
-|cairo|_ |nbsp| |nbsp| |nbsp| |ohio|_ |nbsp| |nbsp| |nbsp| |um|_
-
-|
-
-.. rst-class:: align-center
-
-|osu|_ |nbsp| |nbsp| |nbsp| |ucsc|_ |nbsp| |nbsp| |nbsp| |ucsd|_
-
-.. |ohio| image:: _static/logo/ohio_logo.svg
-    :width: 35%
-    :alt: Ohio supercomupter center logo
-
-.. _ohio: https://www.osu.edu/
-
-.. |cairo| image:: _static/logo/auc_logo.png
-    :width: 20%
-    :alt: University of Cairo logo
-
-.. _cairo: https://www.aucegypt.edu/index.php/
-
-.. |um| image:: _static/logo/um_logo.png
-    :width: 11%
-    :alt: University of Michigan logo
-
-.. _um: https://umich.edu/
-
-.. |osu| image:: _static/logo/osu_logo.svg
-    :width: 15%
-    :alt: Oklahoma State logo
-
-.. _osu: https://go.okstate.edu/
-
-.. |ucsc| image:: _static/logo/ucsc_logo.png
-    :width: 17%
-    :alt: University of California Santa Cruz logo
-
-.. _ucsc: https://www.ucsc.edu/
-
-.. |ucsd| image:: _static/logo/ucsd_logo.png
-    :width: 20%
-    :alt: University of California San Diego logo
-
-.. _ucsd: https://ucsd.edu/
-
-.. |nbsp| unicode:: U+00A0 .. NO-BREAK SPACE
+.. note::
+   This repository is transitioning to governance under the **Linux Foundation CHIPS Alliance** (`chipsalliance.org <https://www.chipsalliance.org/>`_). Mention of organizations above reflects historical contributions only and does not imply ongoing endorsement, sponsorship, or support.

@@ -6,14 +6,10 @@ Current Status -- |current-status|
 .. current_status_text
 
 .. warning::
-   Google and SkyWater are currently treating the current content as an **experimental preview** / **alpha release**.
+   This repository is in the process of transitioning to governance under the Linux Foundation `CHIPS Alliance <https://www.chipsalliance.org/>`_.
 
-While the SKY130 process node and the PDK from which this open source release was derived have been used to create many designs that have been successfully manufactured commercially in significant quantities, the open source PDK is not intended to be used for production settings at this current time. It *should* be usable for doing test chips and initial design verification (but this is not guaranteed).
+This repository and its associated SKY130 library submodules are being prepared for transfer to CHIPS Alliance to establish a **PDK Workgroup** (`CHIPS Alliance Workgroups <https://www.chipsalliance.org/workgroups/>`_). Issues and pull requests are not being actively triaged while the transfer and workgroup formation are underway.
 
-Google, SkyWater and our partners are currently doing internal validation and test designs, including silicon validation or the released data and plan to publish these results.
+This PDK is distributed on an **"AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND**, and neither Google nor SkyWater Technology provides official support or production guarantees for the open source release. See the ":ref:`Versioning Information`" section for a description of the version numbering scheme.
 
-The PDK will be tagged with a production version when ready to do production design, see the ":ref:`Versioning Information`" section for a full description of the version numbering scheme.
-
-To get notified about future new releases of the PDK, and other important news, please sign up on the
-`skywater-pdk-announce mailing list <https://groups.google.com/forum/#!forum/skywater-pdk-announce>`_
-[`join link <https://groups.google.com/forum/#!forum/skywater-pdk-announce/join>`_].
+Users looking for actively maintained SKY130 builds, installers, and documentation for open source EDA flows while governance transitions should check community-maintained resources such as the FOSSi Foundation forks (`fossi-foundation/skywater-pdk <https://github.com/fossi-foundation/skywater-pdk>`_, `open-pdks <https://github.com/fossi-foundation/open-pdks>`_, and `ciel <https://github.com/fossi-foundation/ciel>`_).
